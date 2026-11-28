@@ -1,0 +1,3 @@
+{
+  "install": "(sed -i '/case \\$- in/,/esac/d' ~/.bashrc 2>/dev/null || true) && sudo DEBIAN_FRONTEND=noninteractive apt-get update -qq && sudo DEBIAN_FRONTEND=noninteractive apt-get install -y -qq --no-install-recommends libreoffice poppler-utils && pip3 install --no-input --quiet python-docx python-pptx openpyxl pandas matplotlib Pillow pdf2image"
+}
